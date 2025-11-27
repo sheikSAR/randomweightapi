@@ -1,0 +1,10 @@
+{
+  "name": "netlify-randoms",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^15.11.0"
+  }
+}

@@ -1,0 +1,7 @@
+[build]
+  functions = "netlify/functions"
+  publish = "public"   # change if you have a front-end build folder
+
+# Optional: dev command for local testing (if using netlify-cli)
+[dev]
+  functions = "netlify/functions"
